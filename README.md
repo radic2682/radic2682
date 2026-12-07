@@ -39,11 +39,11 @@
 
 **New on the blog**
 
+- [RISC-V Traps in a Pipeline: Precise Exceptions, Detection Stages, Flush and Interrupt Boundary Checked Against QEMU](https://sunhong.dev/en/post/riscv-pipeline-traps/) · <sub>2026-12-07</sub>
 - [APB Protection, RME, Wake-up, User Signals and Parity Protection: PPROT, PNSE and PWAKEUP Checked with a Model](https://sunhong.dev/en/post/apb-protection-wakeup-user-parity/) · <sub>2026-12-04</sub>
 - [Initialization and Normalization Layers: Measuring Activations and Gradients per Layer and Stabilizing Training with BN and LN](https://sunhong.dev/en/post/initialization-normalization-layers/) · <sub>2026-12-01</sub>
 - [RISC-V Traps 2: Delegation, S-mode Trap CSRs, Interrupt and Exception Priority, WFI on QEMU](https://sunhong.dev/en/post/riscv-trap-delegation-priority-wfi/) · <sub>2026-11-30</sub>
 - [APB Transfers: Writes, Reads, PREADY Waiting, PSLVERR Errors and PSTRB Byte Selection Checked with a Rule Checker](https://sunhong.dev/en/post/apb-transfers-wait-error-strobe/) · <sub>2026-11-27</sub>
-- [Optimization: Comparing SGD, Momentum and Adam on a Valley and MNIST, with Warmup and Clipping](https://sunhong.dev/en/post/optimizers-sgd-momentum-adam/) · <sub>2026-11-25</sub>
 
 </td></tr></table>
 <!-- news:end -->
