@@ -29,21 +29,21 @@
 
 **App releases**
 
+- [IWAE v0.2.13](https://github.com/radic2682/IWAE/releases/tag/v0.2.13) · <sub>2026-12-09</sub>
 - [Waveformer v0.4.7](https://github.com/radic2682/waveformer/releases/tag/v0.4.7) · <sub>2026-12-08</sub>
+- [IWAE v0.2.12](https://github.com/radic2682/IWAE/releases/tag/v0.2.12) · <sub>2026-12-08</sub>
 - [Waveformer v0.4.6](https://github.com/radic2682/waveformer/releases/tag/v0.4.6) · <sub>2026-12-07</sub>
 - [IWAE v0.2.11](https://github.com/radic2682/IWAE/releases/tag/v0.2.11) · <sub>2026-12-07</sub>
-- [Waveformer v0.4.5](https://github.com/radic2682/waveformer/releases/tag/v0.4.5) · <sub>2026-12-04</sub>
-- [Waveformer v0.4.4](https://github.com/radic2682/waveformer/releases/tag/v0.4.4) · <sub>2026-12-04</sub>
 
 </td><td valign="top" width="50%">
 
 **New on the blog**
 
+- [Generalization and Regularization: Measuring Overfitting, Comparing Dropout, Augmentation and Weight Decay, and Seeing Double Descent](https://sunhong.dev/en/post/generalization-regularization/) · <sub>2026-12-09</sub>
 - [RISC-V Traps in a Pipeline: Precise Exceptions, Detection Stages, Flush and Interrupt Boundary Checked Against QEMU](https://sunhong.dev/en/post/riscv-pipeline-traps/) · <sub>2026-12-07</sub>
 - [APB Protection, RME, Wake-up, User Signals and Parity Protection: PPROT, PNSE and PWAKEUP Checked with a Model](https://sunhong.dev/en/post/apb-protection-wakeup-user-parity/) · <sub>2026-12-04</sub>
 - [Initialization and Normalization Layers: Measuring Activations and Gradients per Layer and Stabilizing Training with BN and LN](https://sunhong.dev/en/post/initialization-normalization-layers/) · <sub>2026-12-01</sub>
 - [RISC-V Traps 2: Delegation, S-mode Trap CSRs, Interrupt and Exception Priority, WFI on QEMU](https://sunhong.dev/en/post/riscv-trap-delegation-priority-wfi/) · <sub>2026-11-30</sub>
-- [APB Transfers: Writes, Reads, PREADY Waiting, PSLVERR Errors and PSTRB Byte Selection Checked with a Rule Checker](https://sunhong.dev/en/post/apb-transfers-wait-error-strobe/) · <sub>2026-11-27</sub>
 
 </td></tr></table>
 <!-- news:end -->
