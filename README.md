@@ -29,11 +29,11 @@
 
 **App releases**
 
+- [IWAE v0.2.15](https://github.com/radic2682/IWAE/releases/tag/v0.2.15) · <sub>2026-12-10</sub>
+- [IWAE v0.2.14](https://github.com/radic2682/IWAE/releases/tag/v0.2.14) · <sub>2026-12-09</sub>
 - [IWAE v0.2.13](https://github.com/radic2682/IWAE/releases/tag/v0.2.13) · <sub>2026-12-09</sub>
 - [Waveformer v0.4.7](https://github.com/radic2682/waveformer/releases/tag/v0.4.7) · <sub>2026-12-08</sub>
 - [IWAE v0.2.12](https://github.com/radic2682/IWAE/releases/tag/v0.2.12) · <sub>2026-12-08</sub>
-- [Waveformer v0.4.6](https://github.com/radic2682/waveformer/releases/tag/v0.4.6) · <sub>2026-12-07</sub>
-- [IWAE v0.2.11](https://github.com/radic2682/IWAE/releases/tag/v0.2.11) · <sub>2026-12-07</sub>
 
 </td><td valign="top" width="50%">
 
