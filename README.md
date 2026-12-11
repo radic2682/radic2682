@@ -39,11 +39,11 @@
 
 **New on the blog**
 
+- [AHB Map: AMBA 2 AHB versus AHB-Lite and AHB5, the Four Parts of a System, and What the Signal Tables Count To](https://sunhong.dev/en/post/amba-ahb-map-components/) · <sub>2026-12-11</sub>
 - [Generalization and Regularization: Measuring Overfitting, Comparing Dropout, Augmentation and Weight Decay, and Seeing Double Descent](https://sunhong.dev/en/post/generalization-regularization/) · <sub>2026-12-09</sub>
 - [RISC-V Traps in a Pipeline: Precise Exceptions, Detection Stages, Flush and Interrupt Boundary Checked Against QEMU](https://sunhong.dev/en/post/riscv-pipeline-traps/) · <sub>2026-12-07</sub>
 - [APB Protection, RME, Wake-up, User Signals and Parity Protection: PPROT, PNSE and PWAKEUP Checked with a Model](https://sunhong.dev/en/post/apb-protection-wakeup-user-parity/) · <sub>2026-12-04</sub>
 - [Initialization and Normalization Layers: Measuring Activations and Gradients per Layer and Stabilizing Training with BN and LN](https://sunhong.dev/en/post/initialization-normalization-layers/) · <sub>2026-12-01</sub>
-- [RISC-V Traps 2: Delegation, S-mode Trap CSRs, Interrupt and Exception Priority, WFI on QEMU](https://sunhong.dev/en/post/riscv-trap-delegation-priority-wfi/) · <sub>2026-11-30</sub>
 
 </td></tr></table>
 <!-- news:end -->
