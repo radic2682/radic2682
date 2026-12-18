@@ -39,11 +39,11 @@
 
 **New on the blog**
 
+- [Convolution and Pooling: Building LeNet and AlexNet and Comparing Them with an MLP](https://sunhong.dev/en/post/convolution-lenet-alexnet/) · <sub>2026-12-17</sub>
 - [RISC-V Interrupts: Triggering CLINT/ACLINT, PLIC and AIA (APLIC, IMSIC) on QEMU virt](https://sunhong.dev/en/post/riscv-interrupt-controllers/) · <sub>2026-12-14</sub>
 - [AHB Map: AMBA 2 AHB versus AHB-Lite and AHB5, the Four Parts of a System, and What the Signal Tables Count To](https://sunhong.dev/en/post/amba-ahb-map-components/) · <sub>2026-12-11</sub>
 - [Generalization and Regularization: Measuring Overfitting, Comparing Dropout, Augmentation and Weight Decay, and Seeing Double Descent](https://sunhong.dev/en/post/generalization-regularization/) · <sub>2026-12-09</sub>
 - [RISC-V Traps in a Pipeline: Precise Exceptions, Detection Stages, Flush and Interrupt Boundary Checked Against QEMU](https://sunhong.dev/en/post/riscv-pipeline-traps/) · <sub>2026-12-07</sub>
-- [APB Protection, RME, Wake-up, User Signals and Parity Protection: PPROT, PNSE and PWAKEUP Checked with a Model](https://sunhong.dev/en/post/apb-protection-wakeup-user-parity/) · <sub>2026-12-04</sub>
 
 </td></tr></table>
 <!-- news:end -->
