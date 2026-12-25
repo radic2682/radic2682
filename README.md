@@ -29,11 +29,11 @@
 
 **App releases**
 
+- [Ratatosk v0.2.9](https://github.com/radic2682/ratatosk/releases/tag/v0.2.9) · <sub>2026-12-24</sub>
+- [IWAE v0.2.21](https://github.com/radic2682/IWAE/releases/tag/v0.2.21) · <sub>2026-12-24</sub>
+- [IWAE v0.2.20](https://github.com/radic2682/IWAE/releases/tag/v0.2.20) · <sub>2026-12-24</sub>
+- [IWAE v0.2.19](https://github.com/radic2682/IWAE/releases/tag/v0.2.19) · <sub>2026-12-24</sub>
 - [Waveformer v0.4.8](https://github.com/radic2682/waveformer/releases/tag/v0.4.8) · <sub>2026-12-23</sub>
-- [IWAE v0.2.18](https://github.com/radic2682/IWAE/releases/tag/v0.2.18) · <sub>2026-12-23</sub>
-- [IWAE v0.2.17](https://github.com/radic2682/IWAE/releases/tag/v0.2.17) · <sub>2026-12-23</sub>
-- [IWAE v0.2.16](https://github.com/radic2682/IWAE/releases/tag/v0.2.16) · <sub>2026-12-23</sub>
-- [Ratatosk v0.2.8](https://github.com/radic2682/ratatosk/releases/tag/v0.2.8) · <sub>2026-12-22</sub>
 
 </td><td valign="top" width="50%">
 
